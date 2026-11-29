@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Verðskrá | Einar Ingvars</title>
+  <meta name="description" content="Verðskrá fyrir stúdíó- og brúðkaupsmyndatökur." />
+  <link rel="icon" type="image/png" href="myndir/favicon.png" />
+  <link rel="apple-touch-icon" href="myndir/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#1d1b18" />
+  <link rel="canonical" href="https://eip.is/verdskra.html" />
+  <link rel="alternate" hreflang="is" href="https://eip.is/verdskra.html" />
+  <link rel="alternate" hreflang="en" href="https://eip.is/en/pricing.html" />
+  <link rel="alternate" hreflang="x-default" href="https://eip.is/verdskra.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="is_IS" />
+  <meta property="og:site_name" content="Einar Ingvars Photography" />
+  <meta property="og:title" content="Verðskrá | Einar Ingvars" />
+  <meta property="og:description" content="Verðskrá fyrir stúdíó- og brúðkaupsmyndatökur." />
+  <meta property="og:url" content="https://eip.is/verdskra.html" />
+  <meta property="og:image" content="https://eip.is/myndir/deilimynd.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Heimsóknamæling (Plausible). Taktu athugasemdina af þegar aðgangur er kominn, sjá LEIDBEININGAR.md:
+  <script defer data-domain="eip.is" src="https://plausible.io/js/script.js"></script>
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner">
+
+<!--
+  HVERNIG Á AÐ SETJA INN MYNDIR
+  Hver myndarammi er <div class="media" ...> með merkimiða inni í.
+  Settu <img> inn í rammann í staðinn fyrir <span class="ph">…</span>, t.d.:
+    <div class="media" style="--ratio: 4/5">
+      <img src="myndir/fjolskylda-1.jpg" alt="Fjölskylda á Þingvöllum" />
+    </div>
+  Myndin fyllir rammann sjálfkrafa.
+-->
+
+<header class="nav scrolled">
+  <a href="index.html" class="logo" aria-label="Einar Ingvars Photography, forsíða"><img class="logo-dark" src="myndir/logo.png" alt="Einar Ingvars Photography" width="699" height="300" /><img class="logo-light" src="myndir/logo-hvitt.png" alt="" aria-hidden="true" width="699" height="300" /></a>
+  <nav class="nav-links" aria-label="Aðalvalmynd">
+    <a href="portfolio.html">Portfolio</a>
+    <a href="um-mig.html">Um mig</a>
+    <a href="verdskra.html" aria-current="page">Verðskrá</a>
+    <a href="umsagnir.html">Umsagnir</a>
+    <a href="gjafabref.html">Gjafabréf</a>
+    <a href="en/pricing.html" class="lang-switch" lang="en" hreflang="en" aria-label="English">EN</a>
+    <a href="boka.html" class="btn btn-small">Bóka myndatöku</a>
+  </nav>
+  <button class="menu-toggle" aria-label="Opna valmynd" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<section class="page-head container">
+  <p class="eyebrow">Verðskrá</p>
+  <h1>Pakkar og verð</h1>
+    <p class="page-lead">Allir pakkar innihalda fullunnar myndir í háum gæðum, afhentar í netalbúmi.</p>
+</section>
+
+<section class="pricing container">
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="studio" role="tab">Stúdíó</button>
+    <button class="tab" data-tab="brudkaup" role="tab">Brúðkaup</button>
+  </div>
+  <div class="price-panel active" id="studio">
+    <article class="price-card">
+      <h3>Stúdíó I</h3>
+      <p class="price">49.990 kr</p>
+      <ul><li>12 fullunnar myndir</li><li>Allt að 45 mín í stúdíói</li><li>Hentar vel fyrir 3 einstaklinga</li></ul>
+      <a href="boka.html?tegund=Einstaklings&amp;pakki=St%C3%BAd%C3%AD%C3%B3%20I" class="btn btn-outline">Velja</a>
+    </article>
+    <article class="price-card featured">
+      <span class="badge">Vinsælastur</span>
+      <h3>Stúdíó II</h3>
+      <p class="price">89.990 kr</p>
+      <ul><li>20 fullunnar myndir</li><li>2 bakgrunnar &amp; fataskipti</li><li>Fyrir allt að 6 einstaklinga</li></ul>
+      <a href="boka.html?tegund=Einstaklings&amp;pakki=St%C3%BAd%C3%AD%C3%B3%20II" class="btn">Velja</a>
+    </article>
+    <article class="price-card">
+      <h3>Stúdíó III</h3>
+      <p class="price">119.990 kr</p>
+      <ul><li>40 fullunnar myndir</li><li>Allt að 120 mín í stúdíói</li><li>Forgangur í eftirvinnslu</li><li>2× 20×30 stækkanir í ramma</li></ul>
+      <a href="boka.html?tegund=Einstaklings&amp;pakki=St%C3%BAd%C3%AD%C3%B3%20III" class="btn btn-outline">Velja</a>
+    </article>
+  </div>
+  <div class="price-panel" id="brudkaup">
+    <article class="price-card">
+      <h3>Minnsti pakkinn</h3>
+      <p class="price">195.000 kr</p>
+      <ul><li>Athöfn + parataka</li><li>100 til 200 myndir</li></ul>
+      <a href="boka.html?tegund=Br%C3%BA%C3%B0kaup&amp;pakki=Br%C3%BA%C3%B0kaup%2C%20Minnsti%20pakkinn" class="btn btn-outline">Velja</a>
+    </article>
+    <article class="price-card">
+      <h3>Minni pakkinn</h3>
+      <p class="price">298.000 kr</p>
+      <ul><li>Athöfn</li><li>Fjölskyldu- og hópmyndir</li><li>Parataka</li><li>Byrjun á veislu</li><li>300 til 400 myndir</li></ul>
+      <a href="boka.html?tegund=Br%C3%BA%C3%B0kaup&amp;pakki=Br%C3%BA%C3%B0kaup%2C%20Minni%20pakkinn" class="btn btn-outline">Velja</a>
+    </article>
+    <article class="price-card featured">
+      <span class="badge">Vinsælastur</span>
+      <h3>Stóri pakkinn</h3>
+      <p class="price">398.000 kr</p>
+      <ul><li>Undirbúningur</li><li>Athöfn</li><li>Fjölskyldu- og hópmyndir</li><li>Parataka</li><li>Öll veislan</li><li>400 til 500 myndir</li></ul>
+      <a href="boka.html?tegund=Br%C3%BA%C3%B0kaup&amp;pakki=Br%C3%BA%C3%B0kaup%2C%20St%C3%B3ri%20pakkinn" class="btn">Velja</a>
+    </article>
+  </div>
+  <p class="price-note">Ertu með eitthvað annað í huga? <a href="boka.html">Sendu mér línu</a> og við finnum lausn sem hentar.</p>
+</section>
+
+<section class="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Ferlið</p>
+      <h2>Einfalt frá byrjun til enda</h2>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span>01</span><h3>Hafðu samband</h3><p>Segðu mér hvað þú hefur í huga og við finnum dagsetningu.</p></li>
+      <li class="reveal"><span>02</span><h3>Myndatakan</h3><p>Afslöppuð stemning, ég leiðbeini ykkur svo þið þurfið ekki að hugsa um neitt.</p></li>
+      <li class="reveal"><span>03</span><h3>Eftirvinnsla</h3><p>Ég vel bestu myndirnar og vinn hverja og eina af alúð.</p></li>
+      <li class="reveal"><span>04</span><h3>Afhending</h3><p>Þú færð myndirnar í fallegu netalbúmi, tilbúnar til prentunar.</p></li>
+    </ol>
+  </div>
+</section>
+
+
+<section class="ferming-band" id="ferming">
+  <div class="container ferming-grid">
+    <div class="media reveal" style="--ratio:4/5"><img src="myndir/sm/ferming-fotbolti.jpg" alt="Fermingardrengur með fótbolta" loading="lazy" /></div>
+    <div class="reveal">
+      <p class="eyebrow">Fermingar</p>
+      <h2>Fermingarmyndatökur</h2>
+      <p>Fermingardagurinn er stór áfangi sem á skilið fallegar myndir. Tímarnir á vorin fyllast fljótt, svo það borgar sig að bóka snemma.</p>
+      <ul class="facts">
+        <li>Í stúdíói, úti eða á fermingardaginn sjálfan</li>
+        <li>Einstaklingsmyndir og myndir með fjölskyldunni</li>
+        <li>Hægt að fá stækkanir í ramma fyrir veisluna</li>
+      </ul>
+      <a href="boka.html?tegund=Ferming" class="btn">Bóka fermingarmyndatöku</a>
+    </div>
+  </div>
+</section>
+
+<!-- Yfirfarðu svörin hér og lagaðu að því hvernig þú vinnur (t.d. afhendingartíma) -->
+<section class="faq container">
+  <div class="section-head reveal">
+    <p class="eyebrow">Spurt og svarað</p>
+    <h2>Algengar spurningar</h2>
+  </div>
+  <div class="faq-list reveal">
+    <details class="faq-item">
+      <summary>Hverju eigum við að klæðast?</summary>
+      <p>Látlaus föt í samræmdum litum koma best út. Forðist stór merki og mjög sterk mynstur. Ég sendi ykkur nánari ráð þegar myndatakan hefur verið bókuð.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Hvenær fáum við myndirnar?</summary>
+      <p>Myndirnar koma í netalbúmi innan 2 til 3 vikna frá myndatöku. Í Stúdíó III færðu forgang í eftirvinnslu.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Hvað ef barnið er lasið eða veðrið bregst?</summary>
+      <p>Það gerist og er ekkert mál. Hafðu bara samband og við finnum nýjan tíma sem hentar.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Getur myndatakan verið úti?</summary>
+      <p>Já. Myndatakan getur verið í stúdíóinu eða úti, til dæmis heima, í náttúrunni eða á stað sem skiptir ykkur máli.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Hentar þetta litlum börnum?</summary>
+      <p>Algjörlega. Ég gef mér góðan tíma, leik við börnin og tek pásur þegar þarf. Bestu myndirnar verða oft til þegar börnin gleyma myndavélinni.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Hvernig bóka ég?</summary>
+      <p>Fylltu út <a href="boka.html">bókunarformið</a> og ég hef samband innan sólarhrings til að finna tíma.</p>
+    </details>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo" aria-label="Einar Ingvars Photography, forsíða"><img src="myndir/logo-hvitt.png" alt="Einar Ingvars Photography" width="699" height="300" /></a>
+      <p class="muted">Fjölskyldu-, barna- og viðburðamyndatökur um allt land.</p>
+    </div>
+    <nav>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="um-mig.html">Um mig</a>
+      <a href="verdskra.html">Verðskrá</a>
+      <a href="umsagnir.html">Umsagnir</a>
+      <a href="gjafabref.html">Gjafabréf</a>
+      <a href="boka.html">Bóka</a>
+      <a href="en/pricing.html" lang="en">English</a>
+    </nav>
+    <div class="social">
+      <a href="https://www.instagram.com/einar_ingvars_photography/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=100085310667731" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@einaringvars" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+  <p class="copyright container">© <span class="year">2026</span> Einar Ingvars Photography</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

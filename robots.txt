@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /samthykki.html
+
+Sitemap: https://eip.is/sitemap.xml

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gjafabréf | Einar Ingvars</title>
+  <meta name="description" content="Gefðu myndatöku í gjöf. Gjafabréf fyrir stúdíómyndatöku eða upphæð að eigin vali." />
+  <link rel="icon" type="image/png" href="myndir/favicon.png" />
+  <link rel="apple-touch-icon" href="myndir/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#1d1b18" />
+  <link rel="canonical" href="https://eip.is/gjafabref.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="is_IS" />
+  <meta property="og:site_name" content="Einar Ingvars Photography" />
+  <meta property="og:title" content="Gjafabréf | Einar Ingvars" />
+  <meta property="og:description" content="Gefðu myndatöku í gjöf. Gjafabréf fyrir stúdíómyndatöku eða upphæð að eigin vali." />
+  <meta property="og:url" content="https://eip.is/gjafabref.html" />
+  <meta property="og:image" content="https://eip.is/myndir/deilimynd.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Heimsóknamæling (Plausible). Taktu athugasemdina af þegar aðgangur er kominn, sjá LEIDBEININGAR.md:
+  <script defer data-domain="eip.is" src="https://plausible.io/js/script.js"></script>
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner">
+
+<!--
+  HVERNIG Á AÐ SETJA INN MYNDIR
+  Hver myndarammi er <div class="media" ...> með merkimiða inni í.
+  Settu <img> inn í rammann í staðinn fyrir <span class="ph">…</span>, t.d.:
+    <div class="media" style="--ratio: 4/5">
+      <img src="myndir/fjolskylda-1.jpg" alt="Fjölskylda á Þingvöllum" />
+    </div>
+  Myndin fyllir rammann sjálfkrafa.
+-->
+
+<header class="nav scrolled">
+  <a href="index.html" class="logo" aria-label="Einar Ingvars Photography, forsíða"><img class="logo-dark" src="myndir/logo.png" alt="Einar Ingvars Photography" width="699" height="300" /><img class="logo-light" src="myndir/logo-hvitt.png" alt="" aria-hidden="true" width="699" height="300" /></a>
+  <nav class="nav-links" aria-label="Aðalvalmynd">
+    <a href="portfolio.html">Portfolio</a>
+    <a href="um-mig.html">Um mig</a>
+    <a href="verdskra.html">Verðskrá</a>
+    <a href="umsagnir.html">Umsagnir</a>
+    <a href="gjafabref.html" aria-current="page">Gjafabréf</a>
+    <a href="en/index.html" class="lang-switch" lang="en" hreflang="en" aria-label="English">EN</a>
+    <a href="boka.html" class="btn btn-small">Bóka myndatöku</a>
+  </nav>
+  <button class="menu-toggle" aria-label="Opna valmynd" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<section class="page-head container">
+  <p class="eyebrow">Gjafabréf</p>
+  <h1>Gefðu minningar</h1>
+  <p class="page-lead">Myndataka er gjöf sem lifir lengur en flest annað. Fullkomin í jólapakkann, fyrir afmæli, brúðkaup eða nýja foreldra.</p>
+</section>
+
+<section class="gift container">
+  <div class="gift-grid">
+    <div class="gift-card reveal" aria-hidden="true">
+      <img src="myndir/logo-hvitt.png" alt="" width="699" height="300" />
+      <div>
+        <p class="gift-card-title">Gjafabréf</p>
+        <p class="gift-card-sub">Myndataka</p>
+      </div>
+    </div>
+    <div class="gift-options">
+      <article class="gift-option reveal">
+        <h3>Stúdíó I</h3><p class="price">49.990 kr</p>
+        <p>12 fullunnar myndir, allt að 45 mín í stúdíói.</p>
+        <a href="#panta" class="btn btn-outline" data-gift="Gjafabréf: Stúdíó I">Velja</a>
+      </article>
+      <article class="gift-option featured reveal">
+        <span class="badge">Vinsælast</span>
+        <h3>Stúdíó II</h3><p class="price">89.990 kr</p>
+        <p>20 fullunnar myndir, 2 bakgrunnar og fataskipti.</p>
+        <a href="#panta" class="btn" data-gift="Gjafabréf: Stúdíó II">Velja</a>
+      </article>
+      <article class="gift-option reveal">
+        <h3>Upphæð að eigin vali</h3><p class="price">Þú velur</p>
+        <p>Gildir upp í hvaða myndatöku sem er.</p>
+        <a href="#panta" class="btn btn-outline" data-gift="Gjafabréf: upphæð að eigin vali">Velja</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Svona virkar það</p>
+      <h2>Einfalt og fljótlegt</h2>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span>01</span><h3>Pantaðu</h3><p>Fylltu út formið hér fyrir neðan.</p></li>
+      <li class="reveal"><span>02</span><h3>Greiðsla</h3><p>Ég sendi þér greiðsluupplýsingar samdægurs.</p></li>
+      <li class="reveal"><span>03</span><h3>Gjafabréfið</h3><p>Þú færð fallegt gjafabréf sent í tölvupósti eða prentað.</p></li>
+      <li class="reveal"><span>04</span><h3>Myndatakan</h3><p>Viðtakandinn bókar tíma þegar hentar. Gjafabréfið gildir í 12 mánuði.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="booking booking-page-inline" id="panta">
+  <div class="container booking-grid">
+    <div class="booking-intro reveal">
+      <p class="eyebrow">Panta gjafabréf</p>
+      <h2>Hver á að fá gjöfina?</h2>
+      <p>Pantanir sem berast fyrir 20. desember eru komnar til þín fyrir jól.</p>
+    </div>
+    <!-- Notar sömu Formspree-slóð og bókunarformið, sjá LEIDBEININGAR.md -->
+    <form class="booking-form reveal" data-form action="https://formsubmit.co/ajax/einaringvars@einaringvars.is" method="POST">
+      <input type="hidden" name="_subject" value="Pöntun á gjafabréfi" />
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_captcha" value="false" />
+      <div class="field-row">
+        <div class="field"><label for="g-nafn">Nafnið þitt *</label><input id="g-nafn" name="nafn" autocomplete="name" required /></div>
+        <div class="field"><label for="g-netfang">Netfang *</label><input id="g-netfang" name="email" type="email" autocomplete="email" required /></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="g-gjof">Gjafabréf *</label>
+          <select id="g-gjof" name="gjafabref" required>
+            <option value="">Veldu…</option>
+            <option>Gjafabréf: Stúdíó I</option>
+            <option>Gjafabréf: Stúdíó II</option>
+            <option>Gjafabréf: upphæð að eigin vali</option>
+          </select>
+        </div>
+        <div class="field"><label for="g-upphaed">Upphæð (ef eigin val)</label><input id="g-upphaed" name="upphaed" inputmode="numeric" placeholder="t.d. 30.000 kr" /></div>
+      </div>
+      <div class="field"><label for="g-vidtakandi">Nafn viðtakanda</label><input id="g-vidtakandi" name="vidtakandi" /></div>
+      <div class="field"><label for="g-kvedja">Kveðja á gjafabréfið</label><textarea id="g-kvedja" name="kvedja" rows="3" placeholder="Gleðileg jól! Hlökkum til að sjá myndirnar."></textarea></div>
+      <div class="field"><label for="g-afhending">Afhending *</label>
+        <select id="g-afhending" name="afhending" required>
+          <option>Sent í tölvupósti (PDF)</option>
+          <option>Prentað gjafabréf</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-full">Panta gjafabréf</button>
+      <p class="form-status" role="status" aria-live="polite" hidden></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo" aria-label="Einar Ingvars Photography, forsíða"><img src="myndir/logo-hvitt.png" alt="Einar Ingvars Photography" width="699" height="300" /></a>
+      <p class="muted">Fjölskyldu-, barna- og viðburðamyndatökur um allt land.</p>
+    </div>
+    <nav>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="um-mig.html">Um mig</a>
+      <a href="verdskra.html">Verðskrá</a>
+      <a href="umsagnir.html">Umsagnir</a>
+      <a href="gjafabref.html">Gjafabréf</a>
+      <a href="boka.html">Bóka</a>
+      <a href="en/index.html" lang="en">English</a>
+    </nav>
+    <div class="social">
+      <a href="https://www.instagram.com/einar_ingvars_photography/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=100085310667731" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@einaringvars" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+  <p class="copyright container">© <span class="year">2026</span> Einar Ingvars Photography</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

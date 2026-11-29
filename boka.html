@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bóka myndatöku | Einar Ingvars</title>
+  <meta name="description" content="Bókaðu myndatöku hjá Einari Ingvars." />
+  <link rel="icon" type="image/png" href="myndir/favicon.png" />
+  <link rel="apple-touch-icon" href="myndir/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#1d1b18" />
+  <link rel="canonical" href="https://eip.is/boka.html" />
+  <link rel="alternate" hreflang="is" href="https://eip.is/boka.html" />
+  <link rel="alternate" hreflang="en" href="https://eip.is/en/book.html" />
+  <link rel="alternate" hreflang="x-default" href="https://eip.is/boka.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="is_IS" />
+  <meta property="og:site_name" content="Einar Ingvars Photography" />
+  <meta property="og:title" content="Bóka myndatöku | Einar Ingvars" />
+  <meta property="og:description" content="Bókaðu myndatöku hjá Einari Ingvars." />
+  <meta property="og:url" content="https://eip.is/boka.html" />
+  <meta property="og:image" content="https://eip.is/myndir/deilimynd.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Heimsóknamæling (Plausible). Taktu athugasemdina af þegar aðgangur er kominn, sjá LEIDBEININGAR.md:
+  <script defer data-domain="eip.is" src="https://plausible.io/js/script.js"></script>
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="inner">
+
+<!--
+  HVERNIG Á AÐ SETJA INN MYNDIR
+  Hver myndarammi er <div class="media" ...> með merkimiða inni í.
+  Settu <img> inn í rammann í staðinn fyrir <span class="ph">…</span>, t.d.:
+    <div class="media" style="--ratio: 4/5">
+      <img src="myndir/fjolskylda-1.jpg" alt="Fjölskylda á Þingvöllum" />
+    </div>
+  Myndin fyllir rammann sjálfkrafa.
+-->
+
+<header class="nav scrolled">
+  <a href="index.html" class="logo" aria-label="Einar Ingvars Photography, forsíða"><img class="logo-dark" src="myndir/logo.png" alt="Einar Ingvars Photography" width="699" height="300" /><img class="logo-light" src="myndir/logo-hvitt.png" alt="" aria-hidden="true" width="699" height="300" /></a>
+  <nav class="nav-links" aria-label="Aðalvalmynd">
+    <a href="portfolio.html">Portfolio</a>
+    <a href="um-mig.html">Um mig</a>
+    <a href="verdskra.html">Verðskrá</a>
+    <a href="umsagnir.html">Umsagnir</a>
+    <a href="gjafabref.html">Gjafabréf</a>
+    <a href="en/book.html" class="lang-switch" lang="en" hreflang="en" aria-label="English">EN</a>
+    <a href="boka.html" class="btn btn-small" aria-current="page">Bóka myndatöku</a>
+  </nav>
+  <button class="menu-toggle" aria-label="Opna valmynd" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<section class="booking booking-page">
+  <div class="container booking-grid">
+    <div class="booking-intro reveal">
+      <p class="eyebrow">Bóka myndatöku</p>
+      <h1>Byrjum að skapa minningar saman</h1>
+      <p>Fylltu út formið og ég hef samband innan sólarhrings til að finna tíma sem hentar.</p>
+      <div class="media" style="--ratio:4/3"><img src="myndir/vefur/brudkaup-gardur.jpg" alt="Brúðhjón ganga saman í garði" loading="lazy" /></div>
+    </div>
+
+    <!--
+      FORMIÐ ER TENGT VIÐ FORMSPREE (formspree.io), ókeypis fyrir allt að 50 fyrirspurnir á mánuði.
+      1. Búðu til aðgang á formspree.io og veldu „New form“ með netfanginu sem á að fá fyrirspurnirnar.
+      2. Afritaðu slóðina sem þú færð (lítur út eins og https://formspree.io/f/abcdwxyz).
+      3. Settu hana í action="" hér fyrir neðan í staðinn fyrir SETJA_INN_KODA.
+    -->
+    <form class="booking-form reveal" id="booking-form" data-form action="https://formsubmit.co/ajax/einaringvars@einaringvars.is" method="POST">
+      <input type="hidden" name="_subject" value="Ný fyrirspurn um myndatöku" />
+      <!-- Ruslpóstvörn: falinn reitur sem aðeins vélmenni fylla út -->
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_captcha" value="false" />
+      <div class="field-row">
+        <div class="field"><label for="nafn">Nafn *</label><input id="nafn" name="nafn" autocomplete="name" required /></div>
+        <div class="field"><label for="simi">Sími</label><input id="simi" name="simi" type="tel" autocomplete="tel" /></div>
+      </div>
+      <div class="field"><label for="netfang">Netfang *</label><input id="netfang" name="email" type="email" autocomplete="email" required /></div>
+      <div class="field-row">
+        <div class="field"><label for="tegund">Tegund myndatöku *</label>
+          <select id="tegund" name="tegund" required>
+            <option value="">Veldu…</option>
+            <option>Fjölskyldu</option><option>Barna</option><option>Einstaklings</option>
+            <option>Brúðkaup</option><option>Útskrift</option><option>Ferming</option><option>Annað</option>
+          </select>
+        </div>
+        <div class="field"><label for="dags">Óskuð dagsetning</label><input id="dags" name="dagsetning" type="date" /></div>
+      </div>
+      <div class="field"><label for="pakki">Pakki</label><input id="pakki" name="pakki" placeholder="t.d. Stúdíó II" /></div>
+      <div class="field"><label for="lysing">Lýstu myndatökunni *</label><textarea id="lysing" name="lysing" rows="5" required placeholder="Hversu mörg verða, úti eða inni, hugmyndir…"></textarea></div>
+      <label class="check"><input type="checkbox" name="leyfi_myndbirting" value="Já" /> <span>Það má nota myndir úr myndatökunni á vefnum og samfélagsmiðlum Einars Ingvars. <a href="samthykki.html" target="_blank">Nánar</a></span></label>
+      <button type="submit" class="btn btn-full">Senda fyrirspurn</button>
+      <p class="form-status" role="status" aria-live="polite" hidden></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo" aria-label="Einar Ingvars Photography, forsíða"><img src="myndir/logo-hvitt.png" alt="Einar Ingvars Photography" width="699" height="300" /></a>
+      <p class="muted">Fjölskyldu-, barna- og viðburðamyndatökur um allt land.</p>
+    </div>
+    <nav>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="um-mig.html">Um mig</a>
+      <a href="verdskra.html">Verðskrá</a>
+      <a href="umsagnir.html">Umsagnir</a>
+      <a href="gjafabref.html">Gjafabréf</a>
+      <a href="boka.html">Bóka</a>
+      <a href="en/book.html" lang="en">English</a>
+    </nav>
+    <div class="social">
+      <a href="https://www.instagram.com/einar_ingvars_photography/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=100085310667731" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@einaringvars" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+  <p class="copyright container">© <span class="year">2026</span> Einar Ingvars Photography</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
