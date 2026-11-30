@@ -107,7 +107,16 @@
       </select>
     </div>
 
-    <label class="check"><input type="checkbox" name="ma_birta_umsogn" value="Já" /> <span>Það má birta svarið mitt sem umsögn á vefnum, með fornafni.</span></label>
+    <fieldset class="field choice">
+      <legend>Má ég nota myndir úr myndatökunni á vefnum mínum og samfélagsmiðlum?</legend>
+      <div class="pills">
+        <label><input type="radio" name="ma_nota_myndir" value="Já" /><span>Já</span></label>
+        <label><input type="radio" name="ma_nota_myndir" value="Bara á vefnum" /><span>Bara á vefnum</span></label>
+        <label><input type="radio" name="ma_nota_myndir" value="Nei" /><span>Nei</span></label>
+      </div>
+    </fieldset>
+
+    <label class="check"><input type="checkbox" name="ma_deila_svorum" value="Já" /> <span>Má deila þessum upplýsingum</span></label>
 
     <button type="submit" class="btn btn-full">Senda svör</button>
     <p class="form-status" role="status" aria-live="polite" hidden></p>
