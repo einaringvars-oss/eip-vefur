@@ -68,16 +68,13 @@
 
     <!--
       FORMIÐ ER TENGT VIÐ FORMSPREE (formspree.io), ókeypis fyrir allt að 50 fyrirspurnir á mánuði.
-      1. Búðu til aðgang á formspree.io og veldu „New form“ með netfanginu sem á að fá fyrirspurnirnar.
-      2. Afritaðu slóðina sem þú færð (lítur út eins og https://formspree.io/f/abcdwxyz).
-      3. Settu hana í action="" hér fyrir neðan í staðinn fyrir SETJA_INN_KODA.
+      Öll form á vefnum (bókun, gjafabréf, könnun) senda á sama formið „Könnun“ á formspree.io.
+      Efnislínan (_subject) sýnir hvaðan svarið kemur.
     -->
-    <form class="booking-form reveal" id="booking-form" data-form action="https://formsubmit.co/ajax/einaringvars@einaringvars.is" method="POST">
+    <form class="booking-form reveal" id="booking-form" data-form action="https://formspree.io/f/mnpdkzla" method="POST">
       <input type="hidden" name="_subject" value="Ný fyrirspurn um myndatöku" />
       <!-- Ruslpóstvörn: falinn reitur sem aðeins vélmenni fylla út -->
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
       <div class="field-row">
         <div class="field"><label for="nafn">Nafn *</label><input id="nafn" name="nafn" autocomplete="name" required /></div>
         <div class="field"><label for="simi">Sími</label><input id="simi" name="simi" type="tel" autocomplete="tel" /></div>
