@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hvernig gekk? | Einar Ingvars</title>
+  <meta name="description" content="Stutt könnun eftir myndatöku hjá Einari Ingvars." />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/png" href="myndir/favicon.png" />
+  <link rel="apple-touch-icon" href="myndir/apple-touch-icon.png" />
+  <meta name="theme-color" content="#1d1b18" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="is_IS" />
+  <meta property="og:site_name" content="Einar Ingvars Photography" />
+  <meta property="og:title" content="Hvernig gekk myndatakan?" />
+  <meta property="og:description" content="Tekur innan við tvær mínútur. Takk fyrir að hjálpa mér að gera betur." />
+  <meta property="og:url" content="https://eip.is/konnun.html" />
+  <meta property="og:image" content="https://eip.is/myndir/deilimynd.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="survey-page">
+
+<!--
+  KÖNNUN EFTIR MYNDATÖKU
+  Þessi síða er ekki í valmyndinni og leitarvélar sjá hana ekki. Sendu kúnnum slóðina:
+    https://eip.is/konnun.html
+  Hægt er að forfylla nafn og tegund myndatöku í slóðinni, t.d.:
+    https://eip.is/konnun.html?nafn=Anna&tegund=Fjölskyldu
+  Svörin koma í tölvupósti í gegnum FormSubmit, eins og fyrirspurnir.
+-->
+
+<main class="survey container">
+  <a href="index.html" class="survey-logo" aria-label="Einar Ingvars Photography, forsíða"><img src="myndir/logo.png" alt="Einar Ingvars Photography" width="699" height="300" /></a>
+
+  <p class="eyebrow">Takk fyrir síðast</p>
+  <h1>Hvernig gekk?</h1>
+  <p class="survey-lead">Ég vona að þú njótir myndanna. Það tekur innan við tvær mínútur að svara og hjálpar mér mikið að gera enn betur.</p>
+
+  <form class="booking-form survey-form" id="survey-form" data-form
+        data-success="Takk kærlega fyrir að gefa þér tíma! 📸"
+        action="https://formsubmit.co/ajax/einaringvars@einaringvars.is" method="POST">
+    <input type="hidden" name="_subject" value="Nýtt svar við könnun eftir myndatöku" />
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="tegund" value="" />
+
+    <div class="field"><label for="nafn">Nafn</label><input id="nafn" name="nafn" autocomplete="name" placeholder="Má sleppa" /></div>
+
+    <fieldset class="field rating">
+      <legend>Hvernig fannst þér myndatakan sjálf? *</legend>
+      <div class="stars">
+        <input type="radio" id="m5" name="myndatakan" value="5 af 5" required /><label for="m5" title="Frábær">★</label>
+        <input type="radio" id="m4" name="myndatakan" value="4 af 5" /><label for="m4" title="Mjög góð">★</label>
+        <input type="radio" id="m3" name="myndatakan" value="3 af 5" /><label for="m3" title="Góð">★</label>
+        <input type="radio" id="m2" name="myndatakan" value="2 af 5" /><label for="m2" title="Síðri">★</label>
+        <input type="radio" id="m1" name="myndatakan" value="1 af 5" /><label for="m1" title="Slæm">★</label>
+      </div>
+    </fieldset>
+
+    <fieldset class="field rating">
+      <legend>Hvernig líkar þér við myndirnar? *</legend>
+      <div class="stars">
+        <input type="radio" id="i5" name="myndirnar" value="5 af 5" required /><label for="i5" title="Frábærlega">★</label>
+        <input type="radio" id="i4" name="myndirnar" value="4 af 5" /><label for="i4" title="Mjög vel">★</label>
+        <input type="radio" id="i3" name="myndirnar" value="3 af 5" /><label for="i3" title="Vel">★</label>
+        <input type="radio" id="i2" name="myndirnar" value="2 af 5" /><label for="i2" title="Síður">★</label>
+        <input type="radio" id="i1" name="myndirnar" value="1 af 5" /><label for="i1" title="Illa">★</label>
+      </div>
+    </fieldset>
+
+    <fieldset class="field rating">
+      <legend>Hvernig voru samskiptin, frá bókun að afhendingu?</legend>
+      <div class="stars">
+        <input type="radio" id="s5" name="samskiptin" value="5 af 5" /><label for="s5" title="Frábær">★</label>
+        <input type="radio" id="s4" name="samskiptin" value="4 af 5" /><label for="s4" title="Mjög góð">★</label>
+        <input type="radio" id="s3" name="samskiptin" value="3 af 5" /><label for="s3" title="Góð">★</label>
+        <input type="radio" id="s2" name="samskiptin" value="2 af 5" /><label for="s2" title="Síðri">★</label>
+        <input type="radio" id="s1" name="samskiptin" value="1 af 5" /><label for="s1" title="Slæm">★</label>
+      </div>
+    </fieldset>
+
+    <fieldset class="field choice">
+      <legend>Myndir þú mæla með mér við vini og fjölskyldu?</legend>
+      <div class="pills">
+        <label><input type="radio" name="maelir_med" value="Já, klárlega" /><span>Já, klárlega</span></label>
+        <label><input type="radio" name="maelir_med" value="Líklega" /><span>Líklega</span></label>
+        <label><input type="radio" name="maelir_med" value="Ekki viss" /><span>Ekki viss</span></label>
+        <label><input type="radio" name="maelir_med" value="Nei" /><span>Nei</span></label>
+      </div>
+    </fieldset>
+
+    <div class="field"><label for="best">Hvað stóð upp úr?</label><textarea id="best" name="stod_upp_ur" rows="3"></textarea></div>
+    <div class="field"><label for="betur">Er eitthvað sem mætti gera betur?</label><textarea id="betur" name="maetti_betur" rows="3"></textarea></div>
+
+    <div class="field"><label for="fann">Hvernig fréttir þú af mér?</label>
+      <select id="fann" name="hvernig_frett">
+        <option value="">Veldu…</option>
+        <option>Instagram</option><option>Facebook</option><option>TikTok</option><option>Google</option>
+        <option>Vinir eða fjölskylda</option><option>Hef komið áður</option><option>Annað</option>
+      </select>
+    </div>
+
+    <label class="check"><input type="checkbox" name="ma_birta_umsogn" value="Já" /> <span>Það má birta svarið mitt sem umsögn á vefnum, með fornafni.</span></label>
+
+    <button type="submit" class="btn btn-full">Senda svör</button>
+    <p class="form-status" role="status" aria-live="polite" hidden></p>
+  </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

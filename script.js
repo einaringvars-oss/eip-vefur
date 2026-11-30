@@ -12,7 +12,7 @@ if (document.body.classList.contains('home')) {
 
 // Farsímavalmynd
 const toggle = $('.menu-toggle');
-toggle.addEventListener('click', () => {
+if (toggle) toggle.addEventListener('click', () => {
   const open = nav.classList.toggle('menu-open');
   toggle.setAttribute('aria-expanded', open);
   document.body.style.overflow = open ? 'hidden' : '';
@@ -81,6 +81,15 @@ $$('[data-gift]').forEach(b => b.addEventListener('click', () => {
   if (sel) sel.value = b.dataset.gift;
 }));
 
+// Könnun: forfylla úr slóð (konnun.html?nafn=Anna&tegund=Fjölskyldu)
+const survey = $('#survey-form');
+if (survey) {
+  new URLSearchParams(location.search).forEach((v, k) => {
+    const el = survey.elements[k];
+    if (el && !(el instanceof RadioNodeList)) el.value = v;
+  });
+}
+
 // Öll form send til Formspree
 $$('form[data-form]').forEach(form => {
   const status = $('.form-status', form);
@@ -103,6 +112,7 @@ $$('form[data-form]').forEach(form => {
       if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
       form.reset();
       $$('.field-row, .field, .check, button[type=submit]', form).forEach(el => el.hidden = true);
+      if (form.dataset.success) show(form.dataset.success, 'success'); else
       show(EN ? 'Thank you! Your message has arrived and I’ll be in touch soon. 📸' : 'Takk fyrir! Skilaboðin eru komin til mín og ég hef samband fljótlega. 📸', 'success');
     } catch {
       show(EN ? 'Oops, something went wrong. Please try again or message me on Instagram.' : 'Úps, eitthvað fór úrskeiðis. Reyndu aftur eða hafðu samband á Instagram.', 'error');

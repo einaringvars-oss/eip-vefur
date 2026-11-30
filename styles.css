@@ -456,3 +456,24 @@ em { font-style: italic; }
   .gallery { columns: 2; column-gap: 10px; }
   .g-item { margin-bottom: 10px; }
 }
+
+/* Könnun eftir myndatöku (konnun.html) */
+.survey-page { background: #fff; }
+.survey { max-width: 620px; padding-top: clamp(32px, 6vw, 64px); padding-bottom: 80px; }
+.survey-logo img { width: 150px; height: auto; display: block; margin-bottom: clamp(36px, 7vw, 64px); }
+.survey h1 { font-size: clamp(2.4rem, 7vw, 3.8rem); margin-bottom: 1rem; }
+.survey-lead { color: var(--muted); margin-bottom: 2.6rem; }
+.survey-form { gap: 2rem; }
+.survey-form fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.survey-form legend { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-bottom: .6rem; padding: 0; }
+.stars { display: inline-flex; flex-direction: row-reverse; gap: .2rem; }
+.stars input, .pills input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.stars label { font-size: 2.2rem; line-height: 1; color: var(--line); cursor: pointer; transition: color .15s; padding: 0 .1rem; }
+.stars label:hover, .stars label:hover ~ label, .stars input:checked ~ label { color: var(--accent); }
+.stars input:focus-visible + label { outline: 1px solid var(--ink); outline-offset: 2px; }
+.pills { display: flex; flex-wrap: wrap; gap: .6rem; }
+.survey-form .pills label { cursor: pointer; display: inline-block; margin: 0; text-transform: none; letter-spacing: normal; color: var(--ink); font-size: .9rem; }
+.pills span { display: inline-block; padding: .6rem 1.1rem; border: 1px solid var(--line); font-size: .9rem; transition: border-color .2s, background .2s, color .2s; }
+.pills label:hover span { border-color: var(--ink); }
+.pills input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
+.pills input:focus-visible + span { outline: 1px solid var(--ink); outline-offset: 2px; }
