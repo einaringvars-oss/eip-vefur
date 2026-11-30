@@ -477,3 +477,7 @@ em { font-style: italic; }
 .pills label:hover span { border-color: var(--ink); }
 .pills input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
 .pills input:focus-visible + span { outline: 1px solid var(--ink); outline-offset: 2px; }
+.survey-thanks { padding-top: 1rem; outline: none; }
+.survey-thanks .survey-lead { margin-bottom: 1.2rem; }
+.survey-thanks .btn { margin-top: 1.4rem; }
+.survey-intro[hidden], .survey-thanks[hidden], .survey-form[hidden] { display: none; }

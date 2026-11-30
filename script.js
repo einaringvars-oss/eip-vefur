@@ -112,6 +112,16 @@ $$('form[data-form]').forEach(form => {
       if (!res.ok || !(data.ok === true || String(data.success) === 'true')) throw new Error(data.message || data.error || res.status);
       form.reset();
       $$('.field-row, .field, .check, button[type=submit]', form).forEach(el => el.hidden = true);
+      if (form.dataset.thanks) {
+        // Sérstakur þakkarskjár (könnun): fela form og inngang, sýna þakkir
+        form.hidden = true;
+        if (form.dataset.hide) $$(form.dataset.hide).forEach(el => el.hidden = true);
+        const thanks = $(form.dataset.thanks);
+        thanks.hidden = false;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        thanks.focus({ preventScroll: true });
+        return;
+      }
       if (form.dataset.success) show(form.dataset.success, 'success'); else
       show(EN ? 'Thank you! Your message has arrived and I’ll be in touch soon. 📸' : 'Takk fyrir! Skilaboðin eru komin til mín og ég hef samband fljótlega. 📸', 'success');
     } catch {

@@ -38,12 +38,22 @@
 <main class="survey container">
   <a href="index.html" class="survey-logo" aria-label="Einar Ingvars Photography, forsíða"><img src="myndir/logo.png" alt="Einar Ingvars Photography" width="699" height="300" /></a>
 
-  <p class="eyebrow">Takk fyrir síðast</p>
-  <h1>Hvernig gekk?</h1>
-  <p class="survey-lead">Ég vona að þú njótir myndanna. Það tekur innan við tvær mínútur að svara og hjálpar mér mikið að gera enn betur.</p>
+  <div class="survey-intro">
+    <p class="eyebrow">Takk fyrir síðast</p>
+    <h1>Hvernig gekk?</h1>
+    <p class="survey-lead">Ég vona að þú njótir myndanna. Það tekur innan við tvær mínútur að svara og hjálpar mér mikið að gera enn betur.</p>
+  </div>
+
+  <div class="survey-thanks" id="survey-thanks" hidden tabindex="-1">
+    <p class="eyebrow">Svörin eru komin til mín</p>
+    <h1>Kærar þakkir</h1>
+    <p class="survey-lead">Ég met það mikils að þú gafst þér tíma til að svara. Þín orð hjálpa mér að gera hverja myndatöku enn betri.</p>
+    <p class="survey-lead">Njóttu myndanna, og ég vona að við sjáumst aftur fljótlega.</p>
+    <a href="https://www.instagram.com/einar_ingvars_photography/" class="btn" target="_blank" rel="noopener">Fylgstu með á Instagram</a>
+  </div>
 
   <form class="booking-form survey-form" id="survey-form" data-form
-        data-success="Takk kærlega fyrir að gefa þér tíma! 📸"
+        data-thanks="#survey-thanks" data-hide=".survey-intro"
         action="https://formspree.io/f/mnpdkzla" method="POST">
     <input type="hidden" name="_subject" value="Nýtt svar við könnun eftir myndatöku" />
     <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
