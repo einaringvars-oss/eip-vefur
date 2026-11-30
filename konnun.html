@@ -32,7 +32,7 @@
     https://eip.is/konnun.html
   Hægt er að forfylla nafn og tegund myndatöku í slóðinni, t.d.:
     https://eip.is/konnun.html?nafn=Anna&tegund=Fjölskyldu
-  Svörin koma í tölvupósti í gegnum FormSubmit, eins og fyrirspurnir.
+  Svörin fara í Formspree (formspree.io, formið „Könnun“): í tölvupósti og á yfirliti þar.
 -->
 
 <main class="survey container">
@@ -44,11 +44,9 @@
 
   <form class="booking-form survey-form" id="survey-form" data-form
         data-success="Takk kærlega fyrir að gefa þér tíma! 📸"
-        action="https://formsubmit.co/ajax/einaringvars@einaringvars.is" method="POST">
+        action="https://formspree.io/f/mnpdkzla" method="POST">
     <input type="hidden" name="_subject" value="Nýtt svar við könnun eftir myndatöku" />
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
-    <input type="hidden" name="_template" value="table" />
-    <input type="hidden" name="_captcha" value="false" />
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <input type="hidden" name="tegund" value="" />
 
     <div class="field"><label for="nafn">Nafn</label><input id="nafn" name="nafn" autocomplete="name" placeholder="Má sleppa" /></div>

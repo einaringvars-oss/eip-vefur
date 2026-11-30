@@ -109,7 +109,7 @@ $$('form[data-form]').forEach(form => {
     try {
       const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
+      if (!res.ok || !(data.ok === true || String(data.success) === 'true')) throw new Error(data.message || data.error || res.status);
       form.reset();
       $$('.field-row, .field, .check, button[type=submit]', form).forEach(el => el.hidden = true);
       if (form.dataset.success) show(form.dataset.success, 'success'); else
