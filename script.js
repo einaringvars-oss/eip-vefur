@@ -222,6 +222,8 @@ const INSTA_POOL = [
   ["barn-gaera", "Hlæjandi barn á gæru", "Laughing baby on a sheepskin"],
   ["utskrift-skirteini", "Nýstúdent með skírteinið, svarthvít mynd", "New graduate with her diploma, black and white"],
   ["barn-tunga", "Lítil stelpa rekur út úr sér tunguna", "A baby girl sticking out her tongue"],
+  ["systkini-knus", "Þrjú systkini knúsast í stúdíói", "Three siblings hugging in the studio", "50% 15%"],
+  ["jol-rugguhestur", "Lítil stelpa með jólahúfu á rugguhesti", "A little girl in a Santa hat on a rocking horse", "50% 15%"],
   ["barn-hundur", "Strákur með hvítan hund", "Boy with a white puppy"],
   ["brudkaup-pylsuvagn", "Brúðhjón kyssast við pylsuvagn", "Bride and groom kissing at a hot dog stand", "80% 20%"],
   ["nyfaett-skuggamynd", "Skuggamynd af foreldrum með nýfætt barn", "Silhouette of parents with a newborn"],
