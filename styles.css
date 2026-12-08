@@ -16,7 +16,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body { overflow-x: hidden; background: var(--bg); color: var(--ink); font-family: var(--sans); font-weight: 300; line-height: 1.7; -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-decoration: none; }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 button { font: inherit; cursor: pointer; background: none; border: 0; color: inherit; }
 
 .container { max-width: var(--max); margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); }
