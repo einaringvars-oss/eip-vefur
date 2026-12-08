@@ -339,6 +339,7 @@ em { font-style: italic; }
 /* ---------- Gjafabréf ---------- */
 .gift.container { padding-top: 0; }
 .gift-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(30px, 5vw, 70px); align-items: center; }
+.gift-visual img { display: block; width: 100%; height: auto; filter: drop-shadow(0 24px 30px rgba(29,27,24,.28)) drop-shadow(0 4px 8px rgba(29,27,24,.12)); }
 .gift-card { aspect-ratio: 1.6; background: linear-gradient(135deg, #2a2521, #171513); border-radius: 14px; padding: 9% 9%; display: flex; flex-direction: column; justify-content: space-between; color: #fff; box-shadow: 0 30px 60px -20px rgba(0,0,0,.35); transform: rotate(-3deg); }
 .gift-card img { width: 46%; height: auto; }
 .gift-card-title { font-family: var(--serif); font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); line-height: 1; }
@@ -382,6 +383,7 @@ em { font-style: italic; }
   .ferming-grid, .gift-grid { grid-template-columns: 1fr; }
   .ferming-grid .media { max-width: 360px; }
   .gift-card { max-width: 420px; margin: 0 auto 1rem; }
+  .gift-visual { max-width: 520px; margin: 0 auto 1rem; }
   .gift-option { grid-template-columns: 1fr; grid-template-areas: "h" "price" "p" "btn"; }
   .gift-option .price { text-align: left; }
   .gift-option .btn { justify-self: start; margin-top: .6rem; }
