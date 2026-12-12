@@ -20,15 +20,15 @@ img { display: block; max-width: 100%; height: auto; }
 button { font: inherit; cursor: pointer; background: none; border: 0; color: inherit; }
 
 .container { max-width: var(--max); margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); }
-section { padding: clamp(80px, 12vw, 140px) 0; }
-section.container { padding-top: clamp(80px, 12vw, 140px); padding-bottom: clamp(80px, 12vw, 140px); }
+section { padding: clamp(56px, 7vw, 90px) 0; }
+section.container { padding-top: clamp(56px, 7vw, 90px); padding-bottom: clamp(56px, 7vw, 90px); }
 
 h1, h2, h3 { font-family: var(--serif); font-weight: 300; line-height: 1.12; letter-spacing: -0.01em; }
 h2 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); }
 h3 { font-size: 1.4rem; font-weight: 400; }
 em { font-style: italic; }
 .eyebrow { font-size: .72rem; letter-spacing: .28em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 1rem; }
-.section-head { text-align: center; margin-bottom: clamp(40px, 6vw, 72px); }
+.section-head { text-align: center; margin-bottom: clamp(32px, 4.5vw, 56px); }
 .muted { color: var(--muted); }
 
 /* ---------- Image frames / placeholders ---------- */
@@ -302,7 +302,7 @@ em { font-style: italic; }
 /* Umsögn + CTA */
 .testimonials .section-head { margin-bottom: 1.5rem; }
 .slider-more { display: inline-block; margin-top: 2.4rem; }
-.cta-big { padding: clamp(100px, 14vw, 170px) 0; }
+.cta-big { padding: clamp(72px, 10vw, 120px) 0; }
 .cta-big h2 { font-size: clamp(2.6rem, 6vw, 4.8rem); }
 .cta-big h2 em { color: var(--accent); }
 .cta-actions { display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap; }
