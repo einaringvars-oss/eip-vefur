@@ -161,6 +161,18 @@ em { font-style: italic; }
 .price-card ul { list-style: none; margin-bottom: 2rem; flex: 1; }
 .price-card li { padding: .6rem 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
 .price-card .btn { text-align: center; }
+.price-card.price-wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 2.4rem; padding: 2rem 2.2rem; }
+.price-wide .pw-head { flex: 1; }
+.price-wide h3 { margin-bottom: .4rem; }
+.price-wide .pw-lead { color: var(--muted); font-size: .92rem; max-width: 34rem; }
+.price-wide .pw-price { text-align: right; }
+.price-wide .price { margin: 0; }
+.price-wide .pw-per { color: var(--muted); font-size: .88rem; }
+.price-wide .btn { min-width: 9rem; }
+@media (max-width: 960px) {
+  .price-card.price-wide { flex-direction: column; align-items: stretch; gap: 1.2rem; padding: 2.6rem 2.2rem; }
+  .price-wide .pw-price { text-align: left; }
+}
 .price-note { text-align: center; margin-top: 2.5rem; color: var(--muted); }
 .price-note a { color: var(--ink); border-bottom: 1px solid; }
 
